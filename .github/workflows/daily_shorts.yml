@@ -1,0 +1,100 @@
+name: Daily YouTube Shorts Cloud Automation
+
+on:
+  schedule:
+    # US Prime-Time Finance Schedule (EST/PST) for @TheWealthLab-Suraj
+    # Slot 1: 15:30 UTC = 10:30 AM EST / 7:30 AM PST (9:00 PM IST)
+    - cron: '30 15 * * *'
+    # Slot 2: 00:30 UTC = 7:30 PM EST / 4:30 PM PST (6:00 AM IST)
+    - cron: '30 0 * * *'
+    # Slot 3 (Adaptive Gate >=70%): 03:45 UTC = 10:45 PM EST / 7:45 PM PST (9:15 AM IST)
+    - cron: '45 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  generate-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check adaptive 2-3 Shorts retention gate
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python performance_gate.py --force
+          else
+            python performance_gate.py
+          fi
+
+      - name: Install FFmpeg and typography fonts
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-freefont-ttf fonts-noto-core
+
+      - name: Install Python dependencies
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          pip install --no-cache-dir edge-tts numpy google-api-python-client google-auth-oauthlib
+
+      - name: Ensure Hyperframes browser
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          npx -y hyperframes browser ensure
+
+      - name: Generate Finance Short & Upload to @TheWealthLab-Suraj (Public)
+        if: steps.gate.outputs.should_run == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: public
+        run: |
+          python cloud_run_next.py
+
+      - name: Upload rendered Short & metadata Artifact
+        if: steps.gate.outputs.should_run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-short-wealth-${{ github.run_number }}
+          path: |
+            ready-to-upload/**/short.mp4
+            ready-to-upload/**/youtube_upload_pack.md
+          retention-days: 1
+
+      - name: Commit updated topic state & duplicate prevention ledger
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          git config user.name "wealthlab-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add cloud_topics_state.json published_registry.json
+          git commit -m "chore: update generated short topic state & published registry" || echo "No state change"
+          git pull --rebase origin main || true
+          git push || echo "Skip push if no changes"
+
+      - name: Raise instant failure alarm on GitHub
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --repo "${{ github.repository }}" \
+            --title "[FAILURE ALERT] TheWealthLab Shorts workflow failed (run ${{ github.run_id }})" \
+            --body "Daily Shorts automation for @TheWealthLab-Suraj failed on event \`${{ github.event_name }}\`.\n\nInspect logs: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true

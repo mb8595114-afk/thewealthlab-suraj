@@ -1,0 +1,72 @@
+name: Alternate-Day Finance Long Video Automation
+
+on:
+  schedule:
+    # 22:30 UTC = 5:30 PM EST / 2:30 PM PST on Tue, Thu, Sat (US Evening Prime Time)
+    - cron: '30 22 * * 2,4,6'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  generate-and-upload-long:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install FFmpeg and FreeFont typography
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-freefont-ttf fonts-noto-core
+
+      - name: Install Python dependencies
+        run: |
+          pip install --no-cache-dir edge-tts numpy google-api-python-client google-auth-oauthlib
+
+      - name: Generate 5-6 min Finance Video & Upload to @TheWealthLab-Suraj (Public)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: public
+        run: |
+          python cloud_run_next.py --mode long --bank long_topics_bank.json --state long_topics_state.json
+
+      - name: Upload rendered Long Video, Thumbnail & Metadata Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-long-wealth-${{ github.run_number }}
+          path: |
+            ready-to-upload-long/**/long_video.mp4
+            ready-to-upload-long/**/thumbnail.jpg
+            ready-to-upload-long/**/youtube_upload_pack.md
+          retention-days: 1
+
+      - name: Commit updated long topic state & duplicate prevention ledger
+        run: |
+          git config user.name "wealthlab-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add long_topics_state.json published_registry.json
+          git commit -m "chore: update generated long finance state & published registry" || echo "No state change"
+          git pull --rebase origin main || true
+          git push || echo "Skip push if no changes"
+
+      - name: Raise instant failure alarm on GitHub
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --repo "${{ github.repository }}" \
+            --title "[FAILURE ALERT] TheWealthLab Alternate Long failed (run ${{ github.run_id }})" \
+            --body "Alternate-Day Long automation for @TheWealthLab-Suraj failed. Logs: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
