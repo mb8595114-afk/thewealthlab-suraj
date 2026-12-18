@@ -1,5 +1,5 @@
 {
-  "oauth_last_refreshed_utc": "2026-12-18T05:49:01+00:00",
+  "oauth_last_refreshed_utc": "2026-12-18T06:30:01+00:00",
   "mode": "production",
   "renew_command": "python upload_youtube.py --auth-only --reauth --client-secrets client_secret.json --sync-gh-repo mb8595114-afk/thewealthlab-suraj",
   "note": "Google OAuth app In production (no 7-day Testing token expiry)."
