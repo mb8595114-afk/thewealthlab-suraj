@@ -18,7 +18,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.abspath(__file__))
 ANTIGRAVITY_BRAIN = os.path.join(os.path.dirname(os.path.dirname(ROOT)), "brain")
 REGISTRY_PATH = os.path.join(ROOT, "published_registry.json")
-DEFAULT_REPO = os.environ.get("GITHUB_REPOSITORY", "thewealthlab-suraj")
+DEFAULT_REPO = os.environ.get("GITHUB_REPOSITORY", "mb8595114-afk/thewealthlab-suraj")
 TARGET_PARENTS = ("ready-to-upload", "ready-to-upload-long")
 VIDEO_ARTIFACT_PREFIXES = ("youtube-short-", "youtube-long-")
 

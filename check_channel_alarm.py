@@ -21,7 +21,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_REPO = os.environ.get("GITHUB_REPOSITORY", "thewealthlab-suraj")
+DEFAULT_REPO = os.environ.get("GITHUB_REPOSITORY", "mb8595114-afk/thewealthlab-suraj")
 CHANNEL_ID = "UCsvHrr4kuqFmlO4v7MwydCA"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 

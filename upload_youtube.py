@@ -31,7 +31,7 @@ def record_token_meta(
     payload = {
         "oauth_last_refreshed_utc": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
         "mode": mode,
-        "renew_command": "python upload_youtube.py --auth-only --reauth --client-secrets client_secret.json",
+        "renew_command": "python upload_youtube.py --auth-only --reauth --client-secrets client_secret.json --sync-gh-repo mb8595114-afk/thewealthlab-suraj",
     }
     if mode.startswith("testing"):
         payload["warn_after_days"] = 5.0
