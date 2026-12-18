@@ -1,6 +1,7 @@
 {
   "done_ids": [
-    "wl_long_01_cash_inflation"
+    "wl_long_01_cash_inflation",
+    "wl_long_02_credit_score_fico"
   ],
-  "last_run": "2026-12-18_0653"
+  "last_run": "2026-12-18_0801"
 }
