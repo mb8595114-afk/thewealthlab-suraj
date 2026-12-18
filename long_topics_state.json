@@ -1,4 +1,6 @@
 {
-  "done_ids": [],
-  "last_run": "initialized"
+  "done_ids": [
+    "wl_long_01_cash_inflation"
+  ],
+  "last_run": "2026-12-18_0653"
 }
