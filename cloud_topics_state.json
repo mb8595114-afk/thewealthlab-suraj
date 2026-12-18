@@ -1,4 +1,6 @@
 {
-  "done_ids": [],
-  "last_run": "initialized"
+  "done_ids": [
+    "wl_bank_001pct_trap"
+  ],
+  "last_run": "2026-12-18_0642"
 }
