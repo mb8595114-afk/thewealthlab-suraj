@@ -1133,5 +1133,1650 @@
         "text": "I'm Suraj at The Wealth Lab—how much are you investing or aiming to automate monthly right now? Comment your number below, subscribe, and watch Index Funds vs Stocks right next."
       }
     ]
+  },
+  {
+    "id": "wl_long_05_roth_vs_401k",
+    "lang": "en",
+    "theme": "finance",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • RETIREMENT ORDER",
+    "logo_img": "channel_logo.jpg",
+    "host_img": "host_suraj.jpg",
+    "category_id": "27",
+    "thumbnail_img": "wealth_bank_vault.jpg",
+    "thumb_kicker": "THE WEALTH LAB • FULL BREAKDOWN",
+    "thumb_line1": "ROTH IRA VS 401(K)",
+    "thumb_line2": "EXACT PAYCHECK ORDER",
+    "danger_words": [
+      "tax",
+      "penalty",
+      "miss",
+      "fee",
+      "trap"
+    ],
+    "clue_words": [
+      "roth",
+      "401k",
+      "match",
+      "hsa",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "wealth"
+    ],
+    "yt_tags": [
+      "roth ira vs 401k",
+      "401k match",
+      "hsa investing",
+      "retirement accounts",
+      "thewealthlab"
+    ],
+    "yt_title": "Roth IRA vs 401(k): Exact Order Every US Paycheck Should Follow",
+    "yt_description": "Confused whether your next dollar goes into a workplace 401(k), Roth IRA, HSA, or taxable brokerage? Here is the clear five-step US paycheck order using real tax math.\n\n{CHAPTERS}\n\nComment MATCH, ROTH, or HSA for the step you're working on next, and subscribe to @TheWealthLab-Suraj!\n\nDisclaimer: Educational and informational purposes only — not financial, tax, or investment advice.",
+    "segments": [
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "crimson",
+        "chapter_tag": "THE WEALTH LAB | ACCOUNT CONFUSION",
+        "stat_pill": "WHERE DOES PAYCHECK DOLLAR #1 GO?",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Every payday millions of US workers freeze in front of benefits portals, unsure whether extra savings belong in a traditional four-oh-one-k, a Roth IRA, an HSA, or regular brokerage accounts.",
+        "sfx": "sub_boom"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | WHY ORDER MATTERS",
+        "stat_pill": "SIX FIGURES DIFFERENCE IN RETIREMENT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Pick accounts in the wrong sequence and unnecessary tax bills plus high plan fees silently eat six figures over thirty years. I'm Suraj at The Wealth Lab—here is the straightforward five-step order."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "STEP 01 | EMPLOYER 401K MATCH",
+        "stat_pill": "INSTANT 50% TO 100% RETURN",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Step one is undefeated mathematically: contribute enough to your workplace four-oh-one-k strictly to capture one hundred percent of your company's matching formula—never leave free payroll money unclaimed.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "STEP 01 / 05",
+        "chapter_headline": "Capture Every Dollar Of Employer Match"
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STEP 01 | VESTING CHECK",
+        "stat_pill": "VERIFY YOUR RETENTION TIMELINE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Look up your company vesting schedule inside human resources documents too. Even if matches vest gradually over two or three years, locking down your personal match threshold always starts first."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "crimson",
+        "chapter_tag": "STEP 02 | HIGH-INTEREST DEBT CHECK",
+        "stat_pill": "CRUSH 15%+ CREDIT CARDS FIRST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Step two before maxing optional retirement buckets: wipe high-interest debts above ten to twelve percent APR. Paying off twenty-two percent credit cards guarantees higher risk-free returns than stock markets."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "STEP 02 | KEEP LOW-APR LOANS SEPARATE",
+        "stat_pill": "DON'T RUSH 3% MORTGAGES EARLY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Conversely, never drain retirement tax shelters aggressively just to pay down a three-percent fixed auto note or historic low-rate mortgage while your tax-free compounding window shrinks."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STEP 03 | HEALTH SAVINGS ACCOUNT",
+        "stat_pill": "THE ONLY TRIPLE TAX-FREE BUCKET",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Step three if eligible through a high-deductible health plan: fund an HSA next. Dollars go in pre-tax, grow tax-free when invested in index funds, and leave tax-free for qualified medical expenses forever.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "STEP 03 / 05",
+        "chapter_headline": "The Triple Tax Advantage Of An HSA"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "STEP 03 | INVEST INSIDE YOUR HSA",
+        "stat_pill": "DON'T LEAVE HSA IN 0.05% CASH",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Most people accidentally leave HSA cash sitting uninvested in low bank sweep accounts. Check provider dashboards and move balances above annual deductibles into low-cost broad index funds."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STEP 03 | RECEIPT SHOEBOX TRICK",
+        "stat_pill": "FLEXIBLE TAX-FREE REIMBURSEMENTS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Under current IRS rules, paying modest medical copays out of checking while saving digital receipts lets HSA investments compound untouched—and reimburse years later completely tax-free."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "STEP 04 | ROTH IRA TAX-FREE GROWTH",
+        "stat_pill": "YOUR PRINCIPAL + TAX FLEXIBILITY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Step four after match and HSA: fill your personal Roth IRA. Because contributions use already-taxed dollars, every dollar of lifetime growth and qualified retirement withdrawals comes out completely federal-tax-free.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "STEP 04 / 05",
+        "chapter_headline": "Why Roth IRAs Unlock Control"
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STEP 04 | WIDE INDEX CHOICES",
+        "stat_pill": "BEAT LIMITED WORKPLACE MENUS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Unlike restrictive workplace menus charging zero-point-six percent plan fees, personal Roth IRAs let you pick ultra-cheap broad ETFs charging zero-point-zero-three percent annually."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "violet",
+        "chapter_tag": "STEP 04 | INCOME PHASEOUT WORKAROUND",
+        "stat_pill": "BACKDOOR ROTH BASICS EXPLAINED",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "High earners crossing annual Roth direct-income thresholds should understand clean Backdoor Roth mechanics—but avoid triggering pro-rata taxes if old pre-tax IRAs exist first."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STEP 05 | MAX 401K OR BROKERAGE",
+        "stat_pill": "PRE-TAX VS TAXABLE BRIDGE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Step five once match, HSA, and Roth IRA are complete: circle back to raise workplace four-oh-one-k contributions to lower today's taxable income, or fund taxable brokerage accounts for early flexibility.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "STEP 05 / 05",
+        "chapter_headline": "Finish With Pre-Tax 401(k) & Taxable"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "TAX TIMING | PRE-TAX VS ROTH 401K",
+        "stat_pill": "COMPARE MARGINAL BRACKETS HONESTLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "If your combined federal and state marginal tax bracket sits near twenty-two percent today versus likely lower spending later, pre-tax four-oh-one-k deductions shield upfront cash nicely."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TAX TIMING | YOUNG EARNERS ADVANTAGE",
+        "stat_pill": "LOWER BRACKETS FAVOR ROTH FIRST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Conversely, workers in lower early-career twelve-percent brackets often benefit hugely locking tax rates down cleanly with Roth four-oh-one-k or Roth IRA buckets."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "AUTOMATION | SET ONE PAYDAY ROUTINE",
+        "stat_pill": "REMOVE MONTHLY GUESSWORK",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Set benefits contributions automatically via payroll percentage splits and schedule recurring Roth transfers every first Friday—systems beat willpower every month."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "MISTAKE WATCH | DON'T SKIP CASH BUFFER",
+        "stat_pill": "KEEP 3-6 MONTHS HYSA LIQUID",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "One critical safeguard: before locking all surplus cash into retirement locks until fifty-nine-and-a-half, maintain three to six months liquid inside a four-percent-plus FDIC high-yield savings account."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TAXABLE BONUS | ZERO AGE LOCK",
+        "stat_pill": "LONG-TERM CAPITAL GAINS ADVANTAGE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Standard brokerage investments held over one year qualify for favorable long-term capital gains rates—giving zero-penalty access for career breaks or home purchases anytime."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "CHECKUP | AUDIT PLAN FEES YEARLY",
+        "stat_pill": "FIND HIDDEN ADMIN CHARGES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Open your four-oh-one-k fee disclosure sheet annually: swapping one high-fee target fund for an institutional S&P five-hundred index option quietly saves tens of thousands."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "violet",
+        "chapter_tag": "BONUS TIP | DON'T FORGET BENEFICIARIES",
+        "stat_pill": "UPDATE POD & ACCOUNT FORMS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Finally spend five minutes inside every retirement portal confirming primary beneficiary designations directly—account beneficiary forms override almost every written will automatically during unexpected emergencies."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BONUS TIP | OLD 401K JOB ROLLOVERS",
+        "stat_pill": "CONSOLIDATE OR KEEP CHEAP PLANS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Leaving a job? Either roll high-fee old workplace accounts cleanly into a low-cost personal IRA or keep ultra-cheap institutional index plans—just never cash out balances early and trigger withholding."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "SUMMARY | THE FIVE-STEP LADDER",
+        "stat_pill": "MATCH -> DEBT -> HSA -> ROTH -> MAX",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Remember the ladder: company match first, costly debt second, HSA third, Roth IRA fourth, then extra four-oh-one-k and flexible brokerage last.",
+        "chapter_open": true,
+        "chapter_kicker": "THE RECAP",
+        "chapter_headline": "Your 5-Step US Paycheck Order"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | COMMENT YOUR CURRENT STEP",
+        "stat_pill": "TELL SURAJ STEP 1 TO 5",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "Which step of the five are you focusing on this quarter—match, HSA, Roth IRA, or taxable? Comment your step number below, subscribe to @TheWealthLab-Suraj, and check our index fund video next."
+      }
+    ]
+  },
+  {
+    "id": "wl_long_06_rent_vs_buy_math",
+    "lang": "en",
+    "theme": "finance",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • HOUSING MATH",
+    "logo_img": "channel_logo.jpg",
+    "host_img": "host_suraj.jpg",
+    "category_id": "27",
+    "thumbnail_img": "wealth_home_desk.jpg",
+    "thumb_kicker": "THE WEALTH LAB • FULL BREAKDOWN",
+    "thumb_line1": "RENT VS BUY A HOME",
+    "thumb_line2": "THE 5% RULE EXPLAINED",
+    "danger_words": [
+      "trap",
+      "money",
+      "stuck",
+      "lose",
+      "fees"
+    ],
+    "clue_words": [
+      "5%",
+      "equity",
+      "rent",
+      "mortgage",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "wealth"
+    ],
+    "yt_tags": [
+      "rent vs buy",
+      "5 percent rule housing",
+      "first time home buyer",
+      "mortgage math",
+      "thewealthlab"
+    ],
+    "yt_title": "Renting vs Buying a Home: The 5% Rule Nobody Tells First-Time Buyers",
+    "yt_description": "Is renting always 'throwing money away'? Compare unrecoverable US mortgage interest, property tax, maintenance, and down payment opportunity cost using the 5% Rule.\n\n{CHAPTERS}\n\nComment RENT or BUY with your local city vibe below, and subscribe to @TheWealthLab-Suraj!\n\nDisclaimer: Educational and informational purposes only — not financial, tax, or investment advice.",
+    "segments": [
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "crimson",
+        "chapter_tag": "THE WEALTH LAB | THE BIGGEST GUILT TRIP",
+        "stat_pill": "IS RENTING REALLY THROWING CASH AWAY?",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Almost every young American hears the same Sunday dinner lecture: paying rent throws money straight down a black hole while homeowners automatically build guaranteed wealth.",
+        "sfx": "sub_boom"
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | COMPARE UNRECOVERABLE COSTS",
+        "stat_pill": "BOTH RENTERS AND OWNERS PAY DEAD COSTS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Yet in modern six-to-seven percent mortgage markets, that tidy slogan hides half the ledger. I'm Suraj at The Wealth Lab—today let's compare unrecoverable costs using honest US dollar math."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "THE 5% RULE | HOW IT WORKS",
+        "stat_pill": "THE 3 HIDDEN OWNER EXPENSES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Smart planners compare rent directly against three unrecoverable costs of owning a home—roughly five percent of the property's value every single year divided by twelve.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "COST 01 / 03",
+        "chapter_headline": "Where Unrecoverable Homeowner Cash Goes"
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "COST 01 | PROPERTY TAX + INSURANCE",
+        "stat_pill": "~1.5% TO 2.5% EVERY YEAR FOREVER",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Even after paying off every mortgage dollar, local property taxes plus rising homeowners insurance quietly drain one-and-a-half to over two percent yearly—zero equity added."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "COST 02 | REAL MAINTENANCE & REPAIRS",
+        "stat_pill": "ROOF + HVAC + WATER HEATERS ADD UP",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Next budget one full percent annually for real upkeep: twenty-thousand-dollar roofs, nine-thousand-dollar HVAC units, plumbing surprises, and HOA assessments never forgive tight budgets."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "COST 03 | COST OF CAPITAL (EQUITY VS MARKET)",
+        "stat_pill": "~3% TO 4% MISSED COMPOUNDING",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Finally comes what buyers forget completely: every dollar trapped inside down payments and mortgage interest stops compounding in broad index funds—that third piece rounds out the five-percent rule.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "EXAMPLE MATH",
+        "chapter_headline": "Running A $450,000 Home Example"
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "REAL NUMBERS | $450,000 US HOUSE TEST",
+        "stat_pill": "5% OF $450K = $1,875/MONTH BREAK-EVEN",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Take a typical four-hundred-fifty-thousand-dollar home. Five percent annually equals twenty-two thousand five hundred dollars—or roughly one thousand eight hundred seventy-five monthly in unrecoverable ownership costs."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "COMPARE | IF RENT IS UNDER BREAK-EVEN",
+        "stat_pill": "INVESTING THE DIFFERENCE WINS SILENTLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "If renting an equivalent neighborhood home costs two thousand monthly while total mortgage, tax, insurance, and repairs top three thousand four hundred, renting and investing that surplus wins heavily."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "crimson",
+        "chapter_tag": "AMORTIZATION TRAP | YEARS 1 TO 5",
+        "stat_pill": "80% OF EARLY PAYMENTS GO TO INTEREST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Look closely at amortization tables on a thirty-year six-point-five percent loan: during year one through year three, nearly eighty percent of every monthly mortgage check buys pure bank interest—hardly equity.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "HORIZON RULE",
+        "chapter_headline": "Why Moving Within 5 Years Hurts"
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "CLOSING FRICTION | BUY + SELL TAXES",
+        "stat_pill": "8% TO 10% ROUND-TRIP TRANSACTION FEE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Worse yet, closing origination fees when buying plus five-to-six percent agent commissions and staging when selling erase years of modest appreciation if you move within four years."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "WHEN BUYING WINS | LONG HORIZONS",
+        "stat_pill": "7+ TO 10+ YEARS LOCKS IN HOUSING",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Stay settled seven to ten-plus years, however, and buying becomes a magnificent inflation shield: principal-and-interest payments freeze cleanly while neighborhood rents keep climbing yearly."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "WHEN BUYING WINS | FORCED SAVINGS",
+        "stat_pill": "BEHAVIORAL ADVANTAGE FOR FAMILIES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Home ownership also forces consistent net-worth saving among households that otherwise spend leftover checking surpluses—behavioral consistency matters in real life too."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "RED FLAG | HOUSE-POOR BUDGETS",
+        "stat_pill": "DON'T PUSH HOUSING OVER 30% GROSS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Never stretch approved lender maximums simply because mortgage underwriting clears forty-five percent debt-to-income. Leaving zero room for Roth IRAs traps buyers in gilded cages."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "SMART PREP | CLEAN YOUR DOWN PAYMENT",
+        "stat_pill": "20% AVOIDS PRIVATE MORTGAGE INSURANCE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Saving full emergency reserves plus closing costs beside ten-to-twenty percent down avoids steep private mortgage insurance premiums that add zero homeowner value."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "CREDIT BOOST | CHECK SCORE 6 MOS EARLY",
+        "stat_pill": "740+ TIER SLASHES LOAN COST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Pull FICO credit scores six months prior: moving utilization below nine percent before mortgage rate shopping easily saves thirty to fifty thousand across loan lifespans."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "RENTER RULE | INVEST THE RENT SURPLUS",
+        "stat_pill": "RENTING WINS ONLY IF YOU INVEST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Here is the catch nobody defends for renters: renting beats expensive buying mathematically ONLY when monthly cash saved actually flows automatically into index ETFs—not upgraded cars.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "THE VERDICT",
+        "chapter_headline": "Choose Math And Timeline Over Pressure"
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "LIFESTYLE TEST | SCHOOL DISTRICTS & ROOTS",
+        "stat_pill": "QUALITY OF LIFE STILL COUNTS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Money isn't solely spreadsheets either. Putting down roots, customizing your kitchen freely, securing stable school districts, and locking predictable housing outlays carry genuine family value once monthly math remains comfortable."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "QUICK FORMULA | PRICE-TO-RENT RATIO",
+        "stat_pill": "PRICE / ANNUAL RENT COMPARISON",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Check price-to-rent ratio locally: divide purchase price by twelve months of comparable rent. Above twenty-two strongly favors renting; under fifteen favors buying cleanly."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "ACTION STEP | RUN YOUR OWN 5% NUMBER",
+        "stat_pill": "HOME PRICE X 0.05 DIVIDED BY 12",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Grab target home prices tonight, multiply by zero-point-zero-five, divide by twelve, and compare against similar neighborhood leases calmly without social guilt."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "violet",
+        "chapter_tag": "INSPECTION RULE | BUDGET $5K SURPRISES",
+        "stat_pill": "FIRST-YEAR REPAIRS HIT HARDEST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Even spotless-looking homes hide surprises in year one: setting aside five thousand upfront strictly for inspection discoveries, water heaters, locks, and immediate tools stops credit card debt cleanly."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "cyan",
+        "chapter_tag": "RATE REFINANCE WATCH | DATE RATE, MARRY PRICE",
+        "stat_pill": "CAN YOU AFFORD TODAY WITHOUT REFI?",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Never purchase a stretched home purely gambling that mortgage rates crash next year. Make sure monthly numbers work safely today—any future refinance savings simply become an extra bonus later."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "RECAP | WAIT UNTIL READY",
+        "stat_pill": "STABILITY PLUS BUFFER BEATS FOMO",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Ignore rushing into thirty-year debt strictly from peer pressure. Buy when timeline exceeds seven years, reserves stay full, and total payment stays comfortable.",
+        "chapter_open": true,
+        "chapter_kicker": "CONCLUSION",
+        "chapter_headline": "Buy Homes On Your Timeline, Not FOMO"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | RENT OR BUY IN YOUR CITY?",
+        "stat_pill": "COMMENT RENT VS BUY BELOW",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "In your city right now, does renting or buying make stronger math? Comment RENT or BUY plus your ballpark ratio below, subscribe, and watch our Roth vs 401(k) guide next."
+      }
+    ]
+  },
+  {
+    "id": "wl_long_07_paycheck_budget_system",
+    "lang": "en",
+    "theme": "finance",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • PAYCHECK SYSTEM",
+    "logo_img": "channel_logo.jpg",
+    "host_img": "host_suraj.jpg",
+    "category_id": "27",
+    "thumbnail_img": "wealth_home_desk.jpg",
+    "thumb_kicker": "THE WEALTH LAB • FULL BREAKDOWN",
+    "thumb_line1": "50/30/20 BUDGET FAILS?",
+    "thumb_line2": "BUILD AUTOPILOT PAYDAYS",
+    "danger_words": [
+      "fails",
+      "broke",
+      "stress",
+      "overspend",
+      "guilt"
+    ],
+    "clue_words": [
+      "automate",
+      "sinking",
+      "payday",
+      "bills",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "wealth"
+    ],
+    "yt_tags": [
+      "budgeting system",
+      "50 30 20 rule",
+      "reverse budgeting",
+      "paycheck routine",
+      "thewealthlab"
+    ],
+    "yt_title": "Why 50/30/20 Budgeting Fails High-Cost Cities (Use This Payday System)",
+    "yt_description": "Traditional budgeting apps burn people out after 3 weeks—especially when rent takes 40%+ alone. Here is a 15-minute automated US paycheck routing system.\n\n{CHAPTERS}\n\nComment SPREADSHEET or AUTOPILOT below, and subscribe to @TheWealthLab-Suraj!\n\nDisclaimer: Educational and informational purposes only — not financial, tax, or investment advice.",
+    "segments": [
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "crimson",
+        "chapter_tag": "THE WEALTH LAB | BUDGET BURNOUT",
+        "stat_pill": "WHY BUDGET APPS GET DELETED IN 3 WEEKS",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Almost everyone tries strict expense-tracking budgets once a year, categorizes ninety coffee and grocery receipts cleanly for two weeks, then feels miserable and quits completely.",
+        "sfx": "sub_boom"
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "THE MATH PROBLEM | 50% NEEDS IS OUTDATED",
+        "stat_pill": "HIGH RENT BREAKS TEXTBOOK RATIOS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Worse yet, classic textbooks claiming fixed essentials must stay inside fifty percent break instantly when rent, utilities, childcare, and US health premiums cost sixty percent before dinner."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "THE SOLUTION | REVERSE PAYDAY ROUTING",
+        "stat_pill": "PROTECT GOALS BEFORE CHECKING ACCOUNT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Stop micromanaging every five-dollar latte after the fact. I'm Suraj at The Wealth Lab—replace rigid spreadsheets with a four-bucket reverse paycheck system built in fifteen minutes.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "THE SYSTEM",
+        "chapter_headline": "Split Money On Payday Before Spending"
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BUCKET 01 | FIXED BILLS CHECKING",
+        "stat_pill": "RENT + UTILITIES + INSURANCE ONLY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Create one clean checking hub strictly for predictable monthly bills: rent, electric, internet, phone, minimum debt payments, and groceries. Zero impulse cards connect here."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "BUCKET 02 | INVESTING FIRST",
+        "stat_pill": "PAY YOUR FUTURE SELF AUTOMATICALLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "On payday morning, route fifteen to twenty percent straight out before seeing spending balances: payroll four-oh-one-k first, then automatic monthly transfers to Roth IRAs and index accounts."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "violet",
+        "chapter_tag": "BUCKET 03 | HYSA SINKING FUNDS",
+        "stat_pill": "CAR REPAIRS + TRAVEL + HOLIDAYS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Most budgets break not from coffee—from irregular predictable surprises like new tires, car tags, annual vet bills, and December travel. Park fixed monthly buffers inside dedicated high-yield savings.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "SECRET WEAPON",
+        "chapter_headline": "How Sinking Funds Stop Debt Relapses"
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "EXAMPLE | $150/MO SINKING SHIELD",
+        "stat_pill": "SMOOTH OUT $1,800 ANNUAL SHOCKS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Putting one hundred fifty monthly into a labeled car-and-home HYSA bucket turns sudden nine-hundred-dollar brake jobs from credit card debt into calm routine transfers."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BUCKET 04 | GUILT-FREE SPENDING",
+        "stat_pill": "SPEND WHATEVER STAYS HERE FREELY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Now comes why reverse budgeting actually sticks: every leftover dollar inside your everyday spending debit or paid-off rewards card belongs guilt-free to restaurants, hobbies, and fun."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "HIGH-COST CITY FIX | CONSCIOUS CUTS",
+        "stat_pill": "DON'T CHOP EVERYTHING EQUALLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "When essential housing eats sixty percent in higher-cost metros, squeeze just two low-joy bills ruthlessly—like downgraded car payments or unused streaming bundles—leaving genuine favorites funded.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "CITY ADJUSTMENT",
+        "chapter_headline": "Trim Big 3 Fixed Costs Instead Of Joy"
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "BIG FIX #1 | THE SUBSCRIPTION SWEEP",
+        "stat_pill": "CANCEL DEAD RECURRING CHARGES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Audit twelve months of card statements once this weekend: unused software trials, inflated wireless plans, and duplicate cloud subscriptions regularly leak eighty to two hundred monthly."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BIG FIX #2 | CALL INSURERS YEARLY",
+        "stat_pill": "SHOP AUTO & RENTERS RATES CLEANLY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Spending twenty minutes getting competing auto insurance quotes annually frequently trims forty to ninety monthly for identical coverage—instant raise straight to investing."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "PAYCHECK TIMING | 1ST & 15TH SPLIT",
+        "stat_pill": "MATCH WITHDRAWALS TO PAY DATES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Sync automatic investment drafts two business days AFTER direct deposits clear so bank timing hiccups never trigger embarrassing overdraft charges."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "VARIABLE INCOME | CREATORS & COMMISSION",
+        "stat_pill": "LIVE ON BASELINE, SWEEP PEAKS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "For commission earners, freelancers, or overtime shift workers, pay yourself a fixed conservative monthly baseline salary from business checking, parking spiky bonus months cleanly inside separate tax-and-runway reserves."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "QUARTERLY CHECK | 10-MINUTE AUDIT",
+        "stat_pill": "CHECK NET WORTH INSTEAD OF RECEIPTS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Rather than nagging yourself every Tuesday night, run a calm ten-minute Money Date on the first Sunday each quarter checking balances, debts, and automatic savings percentage."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "violet",
+        "chapter_tag": "CREDIT CARD RULE | AUTOPAY FULL STATEMENT",
+        "stat_pill": "TREAT CARDS LIKE DEBIT + BUFFERS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Still want travel points safely? Link every card strictly to autopay full statement balances from Bucket One—zero interest ever paid, maximum reward flexibility earned."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "COUPLES ALIGNMENT | YOURS MINE OURS",
+        "stat_pill": "REMOVE PARTNER MONEY FRICTION",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Sharing life together? Fund one joint bills-plus-investing hub proportionately to income, then leave small guilt-free personal allowances untraceable so gifts stay surprises."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "RAISE ROUTINE | 50% AUTOMATION RULE",
+        "stat_pill": "INCREASE SAVINGS ON RAISE DAY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Next time annual raises arrive, boost automatic investing transfers by half that net raise on day one—lifestyle improves noticeably while wealth acceleration silently doubles."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "BANK SETUP | NO MONTHLY FEES ALLOWED",
+        "stat_pill": "NEVER PAY TO HOLD YOUR CASH",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Never tolerate monthly checking maintenance fees or zero-percent savings accounts; reputable online FDIC banks and credit unions make multi-bucket automation effortless."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "DON'T OVERCOMPLICATE | 4 ACCOUNTS MAX",
+        "stat_pill": "SIMPLICITY BEATS 12 BANK APPS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Avoid opening twelve confusing micro-accounts. One bills checking, one everyday spending hub, one high-yield emergency-and-sinking reserve, and one investment account covers nearly everyone."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "GROCERY HACK | FIXED WEEKLY CAP",
+        "stat_pill": "ONE DEDICATED CARD OR WEEKLY LIST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Tame fluctuating food bills effortlessly by loading one realistic weekly grocery budget rather than guessing thirty days ahead—even dropping weekly impulse delivery saves two hundred monthly effortlessly."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "ANNUAL RESET | REPRICE INTERNET & PHONE",
+        "stat_pill": "SWITCH CARRIERS IN 20 MINUTES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Compare unlimited MVNO cell plans using major US towers against hundred-dollar legacy phone contracts annually; moving two household lines regularly saves nearly nine hundred tax-free dollars every year."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "violet",
+        "chapter_tag": "BUFFER GUARD | ONE MONTH AHEAD GOAL",
+        "stat_pill": "STOP LIVING PAYCHECK-TO-PAYCHECK",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Over six months, slowly stack one extra month of Bucket One fixed bills right inside checking—suddenly bill deadlines never collide anxiously with Friday direct deposits ever again."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "RECAP | STOP TRACKING GUILT",
+        "stat_pill": "AUTOMATE GOALS, ENJOY THE REST",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Real money mastery isn't spreadsheets—it's boring payday automation quietly sending cash toward assets while life remains enjoyable.",
+        "chapter_open": true,
+        "chapter_kicker": "CONCLUSION",
+        "chapter_headline": "Make Saving Boring, Spending Guilt-Free"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | SPREADSHEET OR AUTOPILOT?",
+        "stat_pill": "TELL SURAJ HOW YOU BUDGET",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "Do you track every receipt manually or run automated payday buckets right now? Comment SPREADSHEET or AUTOPILOT below, subscribe to @TheWealthLab-Suraj, and check FICO Credit Myths next."
+      }
+    ]
+  },
+  {
+    "id": "wl_long_08_kill_debt_fast",
+    "lang": "en",
+    "theme": "finance",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DEBT RESET",
+    "logo_img": "channel_logo.jpg",
+    "host_img": "host_suraj.jpg",
+    "category_id": "27",
+    "thumbnail_img": "wealth_credit_score.jpg",
+    "thumb_kicker": "THE WEALTH LAB • FULL BREAKDOWN",
+    "thumb_line1": "KILL $20K+ DEBT FAST",
+    "thumb_line2": "AVALANCHE VS 0% TRAP",
+    "danger_words": [
+      "trap",
+      "apr",
+      "deferred",
+      "minimum",
+      "penalty"
+    ],
+    "clue_words": [
+      "avalanche",
+      "snowball",
+      "payoff",
+      "interest",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "wealth"
+    ],
+    "yt_tags": [
+      "pay off debt fast",
+      "debt avalanche vs snowball",
+      "0 apr balance transfer",
+      "credit card payoff",
+      "thewealthlab"
+    ],
+    "yt_title": "The Debt Reset Playbook: Avalanche vs Snowball vs 0% APR Traps",
+    "yt_description": "Stuck juggling high-APR credit cards or auto loans? Compare Debt Avalanche vs Debt Snowball math and dodge the hidden traps inside 0% APR promos.\n\n{CHAPTERS}\n\nComment AVALANCHE or SNOWBALL below for your payoff style, and subscribe to @TheWealthLab-Suraj!\n\nDisclaimer: Educational and informational purposes only — not financial, tax, or investment advice.",
+    "segments": [
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "crimson",
+        "chapter_tag": "THE WEALTH LAB | THE WEIGHT OF 22% APR",
+        "stat_pill": "WHY MINIMUMS NEVER MOVE THE NEEDLE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Sending four hundred dollars monthly across five separate debts only to watch balances barely shrink feels exhausting—because compounding works violently backwards at twenty-plus percent APR.",
+        "sfx": "sub_boom"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | WIN BOTH MATH & MOMENTUM",
+        "stat_pill": "CHOOSE THE STRATEGY YOU WON'T QUIT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "I'm Suraj at The Wealth Lab. Today we'll compare pure-math Debt Avalanche against psychological Debt Snowball, plus three dangerous traps lurking inside zero-percent promotional offers."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "FIRST SHIELD | $1,500 MINI EMERGENCY CASH",
+        "stat_pill": "STOP RUNNING BACK TO CREDIT CARDS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Before firing extra debt payments, build a starter one-thousand-five-hundred-dollar buffer inside high-yield savings. Without small cash buffers, every flat tire forces fresh credit card swipes.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "STEP 01 / 04",
+        "chapter_headline": "Build A Starter Cash Shield First"
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "401K RULE | STILL GRAB FREE MATCH",
+        "stat_pill": "NEVER GIVE UP 100% EMPLOYER MONEY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Also keep contributing strictly up to your workplace four-oh-one-k match percentage during debt payoff—a guaranteed one-hundred percent employer match still beats even twenty-two percent card APR."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "METHOD 1 | THE DEBT AVALANCHE",
+        "stat_pill": "ATTACK HIGHEST APR FIRST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Rank every non-mortgage loan from highest interest rate down to lowest. Pay bare minimums across everything, then throw every spare dollar strictly at the single highest APR balance.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "METHOD COMPARISON",
+        "chapter_headline": "Avalanche Math Vs Snowball Wins"
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "WHY AVALANCHE WINS PURE MATH",
+        "stat_pill": "SAVES MAXIMUM LIFETIME INTEREST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Because high-APR debt compounds fastest daily, eliminating twenty-seven percent retail cards before six-percent student loans shaves months off timelines and saves maximum real cash."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "METHOD 2 | THE DEBT SNOWBALL",
+        "stat_pill": "ATTACK SMALLEST BALANCE FIRST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Alternatively, Debt Snowball ignores rates briefly to target the smallest balance first. Knocking out an annoying six-hundred-dollar medical bill inside thirty days builds instant mental momentum."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "THE HYBRID WIN | KILL ONE TINY ONE FIRST",
+        "stat_pill": "BEST OF BOTH PSYCHOLOGIES",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Notice the smart hybrid trick: wipe out one tiny annoying balance under one thousand dollars for immediate breathing room—then pivot immediately to pure highest-APR Avalanche."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "crimson",
+        "chapter_tag": "PROMO TRAP 01 | DEFERRED INTEREST",
+        "stat_pill": "BACKDATED APR SURPRISE ON RETAIL CARDS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Watch out for store financing promising zero interest for twelve months on furniture or electronics: many use deferred interest, charging retroactive twenty-nine percent backdated to day one if unpaid by a dollar.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "BEWARE PROMOS",
+        "chapter_headline": "3 Hidden Traps In 0% APR Balance Transfers"
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "PROMO TRAP 02 | 3% TO 5% TRANSFER FEES",
+        "stat_pill": "UPFRONT FEE + CONTINUED SWIPING",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Zero-percent bank balance transfer cards still charge three-to-five percent upfront fees cleanly. Worse, continuing to swipe the old cleared card doubles debt instantly within six months."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "PROMO TRAP 03 | UTILIZATION SPIKES",
+        "stat_pill": "SINGLE MAXED TRANSFER CARD HURTS FICO",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Dumping ten thousand across one new ten-thousand-limit transfer card creates one-hundred-percent utilization on that account, temporarily dipping FICO scores until paid down."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "WHEN 0% WORKS | DISCIPLINED PAYOFF",
+        "stat_pill": "FREEZE OLD CARDS & DIVIDE BY 15",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "A zero-percent transfer helps ONLY when old cards stay locked away in a drawer, you avoid new balances, and monthly auto-pay clears full promo balances before expiration."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "PRO PHONE CALL | ASK FOR APR REDUCTION",
+        "stat_pill": "TEN-MINUTE CALL OFTEN WORKS",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Call existing card issuers directly after clean on-time streaks and ask politely for temporary APR hardship or retention drops—dropping twenty-six to eighteen percent saves hundreds painlessly."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "cyan",
+        "chapter_tag": "EXTRA CASH LEVER | SELL IDLE CLUTTER",
+        "stat_pill": "ONE $1,000 WEEKEND BOOST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Kickstart momentum by selling unused electronics, tools, or gym gear sitting idle around closets—one quick one-thousand-dollar chunk kills daily interest immediately."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "violet",
+        "chapter_tag": "AVOID BAD RELIEF | SKIP SETTLEMENT SCAMS",
+        "stat_pill": "FOR-PROFIT COMPANIES TANK CREDIT",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Stay away from pushy commercials telling borrowers to stop paying bills for debt settlement fees; legitimate nonprofit NFCC credit counselors negotiate lower rates transparently without wreckage."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "STUDENT LOANS | CHECK RATES CAREFULLY",
+        "stat_pill": "FEDERAL PROTECTIONS MATTER",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Think twice before refinancing federal student loans purely for slightly lower private APR—you permanently sacrifice income-driven repayment flexibility, forbearance shields, and valuable public service forgiveness."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "MOMENTUM SNOWBALL | ROLL OLD MINIMUMS",
+        "stat_pill": "NEVER ABSORB FREED CASH INTO BUDGET",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Here is the magic rule when each loan reaches zero: immediately add that entire old monthly payment directly onto the next debt target—never absorb freed cash back into spending."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "POST-DEBT FLIP | BECOME THE INVESTOR",
+        "stat_pill": "REALLOCATE PAYMENT STRAIGHT TO WEALTH",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Imagine paying nine hundred monthly freeing yourself cleanly after twenty-four months—the very next morning, redirect that exact nine hundred into broad index funds toward your first million."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "cyan",
+        "chapter_tag": "HABIT LOCK | DELETE SAVED CARD NUMBERS",
+        "stat_pill": "ADD FRICTION TO IMPULSE CLICKS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Remove stored card digits inside one-click shopping browsers during payoff; adding twenty seconds to find your wallet cuts impulsive midnight orders dramatically."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "WINDFALL RULE | 90% STRAIGHT TO TARGET",
+        "stat_pill": "KEEP 10% FOR SMALL BREATHING JOY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "When tax refunds or unexpected bonuses hit checking, immediately throw ninety percent onto your primary debt target and spend ten percent guilt-free so deprivation never triggers relapse splurges."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "violet",
+        "chapter_tag": "VISUAL TRACKER | WEEKLY PROGRESS BAR",
+        "stat_pill": "WATCH NET WORTH CROSS ZERO LINE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Keep one simple debt thermometer note on your refrigerator or home screen; watching balances fall weekly rewires stress into measurable control every single paycheck."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "SUMMARY | ONE FOCUSED TARGET WINS",
+        "stat_pill": "MINIMUMS EVERYWHERE, FIRE AT ONE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Pick either Avalanche or Hybrid Snowball today, protect your starter buffer, freeze new swipes, and track balances falling weekly.",
+        "chapter_open": true,
+        "chapter_kicker": "CONCLUSION",
+        "chapter_headline": "Every Freed Payment Fuels Future Wealth"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | AVALANCHE OR SNOWBALL?",
+        "stat_pill": "COMMENT YOUR STRATEGY BELOW",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "Are you tackling highest APR first with Avalanche or building quick wins with Snowball? Comment your pick below, subscribe to @TheWealthLab-Suraj, and watch 7 Wealth Traps next."
+      }
+    ]
+  },
+  {
+    "id": "wl_long_09_tax_brackets_myths",
+    "lang": "en",
+    "theme": "finance",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • US TAX MATH",
+    "logo_img": "channel_logo.jpg",
+    "host_img": "host_suraj.jpg",
+    "category_id": "27",
+    "thumbnail_img": "wealth_cash_inflation.jpg",
+    "thumb_kicker": "THE WEALTH LAB • FULL BREAKDOWN",
+    "thumb_line1": "TAX BRACKET MYTHS",
+    "thumb_line2": "HOW MARGINAL RATES WORK",
+    "danger_words": [
+      "myth",
+      "shrink",
+      "lose",
+      "penalty",
+      "overpay"
+    ],
+    "clue_words": [
+      "marginal",
+      "effective",
+      "bracket",
+      "deduction",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "wealth"
+    ],
+    "yt_tags": [
+      "us tax brackets explained",
+      "marginal vs effective tax",
+      "does a raise hurt taxes",
+      "401k tax savings",
+      "thewealthlab"
+    ],
+    "yt_title": "How US Tax Brackets Actually Work (Why a Raise Never Shrinks Your Pay)",
+    "yt_description": "Afraid overtime or a pay raise pushes all your income into a higher US tax bracket? Learn marginal vs effective tax math and legal tax-lowering tools cleanly.\n\n{CHAPTERS}\n\nComment RAISE or DEDUCTION if this cleared up the bracket myth, and subscribe to @TheWealthLab-Suraj!\n\nDisclaimer: Educational and informational purposes only — not financial, tax, or investment advice.",
+    "segments": [
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "THE WEALTH LAB | THE BIGGEST PAYCHECK MYTH",
+        "stat_pill": "DOES A RAISE EVER MAKE YOU POORER?",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Every spring workers actually turn down overtime shifts or modest promotions fearing one scary rumor: crossing into the next federal tax bracket taxes their entire salary at higher rates.",
+        "sfx": "sub_boom"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | PROGRESSIVE TAX BUCKETS",
+        "stat_pill": "ONLY THE TOP SLICE GETS TAXED HIGHER",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "That fear costs hard-working households thousands—and rests on completely false math. I'm Suraj at The Wealth Lab; let's explain progressive US tax brackets in three crisp minutes."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "HOW BUCKETS WORK | STEP BY STEP",
+        "stat_pill": "FIRST SLICE IS ALWAYS TAX-FREE / LOWEST",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Picture your annual income pouring into stacked glass buckets. Every dollar fills the zero-percent standard deduction bucket first before a single cent touches taxable percentages.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "CONCEPT 01 / 04",
+        "chapter_headline": "Taxes Pour Through Progressive Buckets"
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "MARGINAL BUCKETS | 10% THEN 12% THEN 22%",
+        "stat_pill": "TOP BRACKET ONLY HITS EXCESS DOLLARS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Once taxable income crosses from the twelve-percent bucket into twenty-two percent, ONLY the new dollars spilling over that line face twenty-two percent—earlier dollars keep their lower ten and twelve percent rates forever."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "PROVEN EXAMPLE | CROSSING BY $1,000",
+        "stat_pill": "YOU STILL TAKE HOME $780 MORE",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Suppose a pay raise pushes your taxable dollars one thousand dollars above the twenty-two percent cutoff. Your earlier paycheck keeps identical taxes, while you keep roughly seven hundred eighty of that extra grand."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "cyan",
+        "chapter_tag": "EFFECTIVE VS MARGINAL RATE",
+        "stat_pill": "WHY YOUR REAL TAX RATE IS LOWER",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "That explains why someone 'in the twenty-two percent bracket' frequently pays an effective overall federal tax rate near eleven to fourteen percent after deductions and lower starter buckets.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "CONCEPT 02 / 04",
+        "chapter_headline": "Why Effective Rate Beats Headline Fear"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "WITHHOLDING SHOCK | DON'T CONFUSE WITHHOLDING",
+        "stat_pill": "LARGE BONUS CHECKS OVER-WITHHOLD",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Why do bonuses sometimes feel heavily taxed on pay stubs? Employers often withhold bonuses at flat twenty-two percent payroll estimates—any overpayment returns cleanly on spring tax filings."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TOOL 01 | PRE-TAX 401K CONTRIBUTIONS",
+        "stat_pill": "SHIELD DOLLARS AT YOUR TOP BRACKET",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Now look how smart planning lowers taxes legally: contributing dollars to a traditional four-oh-one-k removes cash straight from your highest marginal bucket first.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "TAX REDUCTION",
+        "chapter_headline": "Legal Tools To Shrink Top-Bracket Cash"
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "REAL SAVING | $5,000 SHIELDED = $1,100+",
+        "stat_pill": "IMMEDIATE 22% FEDERAL + STATE RELIEF",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Dropping five thousand extra pre-tax into your four-oh-one-k while sitting in a twenty-two percent federal bracket immediately trims one thousand one hundred off federal income taxes—plus potential state savings."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TOOL 02 | HSA DOUBLE SAVINGS",
+        "stat_pill": "NO PAYROLL FICA TAX EITHER",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Better still through payroll: HSA deposits dodge not just federal income taxes, but seven-point-six-five percent Social Security and Medicare FICA payroll taxes simultaneously."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "WATCH OUT | TAXABLE SAVINGS INTEREST",
+        "stat_pill": "ORDINARY RATES ON HYSA + CDs",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Remember while holding cash in high-yield savings: interest earned inside HYSAs gets taxed annually at ordinary marginal brackets—making Roth and index capital gains much gentler for long-term wealth."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TOOL 03 | LONG-TERM CAPITAL GAINS",
+        "stat_pill": "HOLD OVER 365 DAYS FOR LOWER RATES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Selling profitable index shares inside regular brokerages after holding three-hundred-sixty-six days qualifies for favorable zero, fifteen, or twenty percent long-term capital gains brackets—never ordinary rates.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "INVESTOR ADVANTAGE",
+        "chapter_headline": "Why Investors Pay Less Tax Than Wages"
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "AVOID SHORT TRAPS | DAY TRADING TAX",
+        "stat_pill": "HOLDING <1 YEAR COSTS FULL WAGE RATE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Conversely, flipping stocks every few weeks creates short-term gains taxed identically to regular wages—eating net returns silently every April."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "TOOL 04 | TAX-LOSS HARVESTING",
+        "stat_pill": "OFFSET GAINS OR $3,000 INCOME",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "During market pullbacks inside taxable brokerages, carefully swapping a temporarily down index fund for a non-identical broad alternative locks tax losses to offset gains legally."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "RETIREMENT CLIFF NOTE | WATCH SUBSIDY CUTS",
+        "stat_pill": "ONLY RARE BENEFIT CLIFFS MATTER",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "One small nuance worth watching: certain income-linked benefits like ACA healthcare subsidies or student loan plans step smoothly by Adjusted Gross Income—another reason pre-tax contributions help."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "violet",
+        "chapter_tag": "STATE TAXES MATTER | CHECK STATE LINE",
+        "stat_pill": "STATE INCOME VARIES FROM 0% TO 13%",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Always factor state income tax brackets too when comparing remote salaries, pre-tax deferrals, or municipal bond alternatives across high-tax versus zero-income-tax states."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "REFUND MYTH | HUGE REFUNDS ARE ZERO-LOANS",
+        "stat_pill": "TARGET NEAR $0 SURPRISE APRIL BILL",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Celebrating massive four-thousand-dollar spring tax refunds really celebrates giving Washington an interest-free loan all year; adjusting W-4 allowances frees extra cash every month instead."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "TAKE RAISE YES | NEVER REFUSE INCOME",
+        "stat_pill": "ALWAYS KEEP ~70%+ OF EXTRA WAGES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Bottom line: take every raise, side gig, and performance bonus eagerly, then redirect excess top-bucket dollars into pre-tax retirement shelters deliberately."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "SPRING CHECKLIST | ORGANIZE W-2 & 1099S",
+        "stat_pill": "DEDUCT ELIGIBLE TRADITIONAL/HSA MOVES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Before April tax filing deadlines, verify you captured every eligible HSA and IRA contribution window for prior tax years cleanly."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "amber",
+        "chapter_tag": "SIDE GIG RULE | SAVE 25%-30% FOR IRS",
+        "stat_pill": "SEPARATE 1099 QUARTERLY ESTIMATES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Earn freelance income without traditional W-2 withholding? Sweep twenty-five to thirty percent of every client invoice immediately into separate high-yield savings strictly reserved for IRS quarterly payments."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "violet",
+        "chapter_tag": "CHILD & FAMILY CREDITS | VERIFY LIMITS",
+        "stat_pill": "DON'T MISS FSA OR DEPENDENT CARE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Working parents should also audit workplace Dependent Care FSA tax shelters and federal credit limits annually—saving taxes dollar-for-dollar before cash ever hits checking."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "RECAP | KEEP MORE OF WHAT YOU EARN",
+        "stat_pill": "MARGINAL RATES ONLY TAX TOP SLICE",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Progressive federal tax buckets protect lower foundational earnings automatically, and strategic pre-tax retirement accounts let consistent savers grow richer smoothly year after year without paycheck paranoia.",
+        "chapter_open": true,
+        "chapter_kicker": "CONCLUSION",
+        "chapter_headline": "Never Fear A Raise Again"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | DID THAT CLEAR UP BRACKETS?",
+        "stat_pill": "COMMENT RAISE BELOW & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "Had anyone ever warned you against taking a raise because of taxes? Comment YES or NO below, subscribe to @TheWealthLab-Suraj, and check our $500 to $1 Million roadmap next."
+      }
+    ]
+  },
+  {
+    "id": "wl_long_10_retire_early_4pct",
+    "lang": "en",
+    "theme": "finance",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • RETIREMENT MATH",
+    "logo_img": "channel_logo.jpg",
+    "host_img": "host_suraj.jpg",
+    "category_id": "27",
+    "thumbnail_img": "wealth_compound.jpg",
+    "thumb_kicker": "THE WEALTH LAB • FULL BREAKDOWN",
+    "thumb_line1": "HOW MUCH TO RETIRE?",
+    "thumb_line2": "THE REAL 4% MATH",
+    "danger_words": [
+      "shortfall",
+      "inflation",
+      "penalty",
+      "crash",
+      "broke"
+    ],
+    "clue_words": [
+      "25x",
+      "4%",
+      "bridge",
+      "coast",
+      "suraj"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "watch",
+      "below",
+      "wealth"
+    ],
+    "yt_tags": [
+      "how much to retire",
+      "4 percent rule",
+      "financial independence retire early",
+      "coast fire",
+      "thewealthlab"
+    ],
+    "yt_title": "How Much You Actually Need to Retire Early in the US (Real Math)",
+    "yt_description": "Forget vague multi-million guesses: calculate your exact personal US retirement number using the 25x Rule, healthcare bridging, and safe withdrawal buffers.\n\n{CHAPTERS}\n\nComment your target FI number or age below, and subscribe to @TheWealthLab-Suraj!\n\nDisclaimer: Educational and informational purposes only — not financial, tax, or investment advice.",
+    "segments": [
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "crimson",
+        "chapter_tag": "THE WEALTH LAB | THE MYSTERY NUMBER",
+        "stat_pill": "STOP GUESSING RANDOM MILLIONS",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Ask ten neighbors how much money you need to retire comfortably in America and half blurt out random intimidating numbers like five million—without realizing retirement math depends strictly on annual expenses.",
+        "sfx": "sub_boom"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "INTRO | YOUR PERSONAL FREEDOM NUMBER",
+        "stat_pill": "SPENDING DICTATES TARGET MORE THAN INCOME",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Someone earning three hundred thousand while spending two hundred eighty needs far more portfolio than someone happily living debt-free on sixty thousand. I'm Suraj at The Wealth Lab—here is the real math."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "amber",
+        "chapter_tag": "THE 25X RULE | SIMPLE CORE FORMULA",
+        "stat_pill": "ANNUAL SPENDING X 25 = FREEDOM TARGET",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Start with classic Trinity Study retirement math: calculate what your lifestyle genuinely costs per year—say sixty thousand dollars—then multiply by twenty-five to find one point five million dollars.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "FORMULA 01 / 04",
+        "chapter_headline": "Calculate Your Exact 25x Freedom Number"
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "cyan",
+        "chapter_tag": "WHY 4% WORKS | INFLATION-ADJUSTED DRAWS",
+        "stat_pill": "WITHDRAW 4% YEAR 1, ADJUST FOR CPI",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Why twenty-five times? Because withdrawing four percent in year one—sixty thousand dollars—then bumping withdrawals strictly with annual inflation historically survived thirty-year horizons across diversified stocks and bonds."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "EARLY RETIREMENT TWEAK | USE 3.5% SAFETY",
+        "stat_pill": "40 TO 50 YEAR HORIZONS NEED MARGIN",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Planning to leave traditional careers young around age forty-five instead of sixty-five? Dividing annual spending by zero-point-zero-three-five—around twenty-eight point five times—adds extra forty-year crash protection."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "MILESTONE CHECK | DISCOVER COAST FI",
+        "stat_pill": "STOP STRESSING ONCE BASE COMPOUNDS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Wait—even hitting full freedom feels far away right now, check Coast FI first: saving solidly early until current portfolios can coast untouched on compound returns until age sixty-five.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "MILESTONE HACK",
+        "chapter_headline": "Why Coast FI Frees Your 30s & 40s"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "COAST EXAMPLE | $200K AT AGE 35",
+        "stat_pill": "GROWS TO ~$1.7M AT 65 WITHOUT ADDING MORE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "At eight percent nominal compounding across thirty years, roughly two hundred thousand invested by age thirty-five multiplies near two million by sixty-five—even if you strictly earn enough to cover current bills thereafter."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "crimson",
+        "chapter_tag": "US CHALLENGE 01 | HEALTHCARE BEFORE 65",
+        "stat_pill": "BUDGET ACA PLANS BEFORE MEDICARE",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Unlike other countries, retiring early in the United States requires explicitly pricing healthcare between quitting work and Medicare age sixty-five via Affordable Care Act marketplace estimates.",
+        "sfx": "riser",
+        "chapter_open": true,
+        "chapter_kicker": "US SPECIFICS",
+        "chapter_headline": "Bridging Healthcare & Early Cash Access"
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "amber",
+        "chapter_tag": "ACA LEVER | MANAGING TAXABLE INCOME",
+        "stat_pill": "LOW MODIFIED AGI HELPS SUBSIDIES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Notice how Roth conversions, brokerage principal draws, and HSA medical reserves help households shape taxable Adjusted Gross Income cleanly so healthcare remains surprisingly affordable."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "US CHALLENGE 02 | ACCESS BEFORE 59.5",
+        "stat_pill": "HOW TO TAP 401K FUNDS WITHOUT 10% PENALTY",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Worry your cash sits locked inside four-oh-one-k plans until fifty-nine-and-a-half? Planners use three legal bridges: taxable brokerages, penalty-free Roth contributions, and five-year Roth conversion ladders."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "BRIDGE TRICK | RULE 72(T) & RULE OF 55",
+        "stat_pill": "SEPARATION FROM SERVICE RULE BASICS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Leaving an employer in the calendar year turning fifty-five even opens penalty-free withdrawals directly from that current workplace four-oh-one-k without waiting four-and-a-half more years."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "crimson",
+        "chapter_tag": "CRASH PROTECTION | SEQUENCE RISK SHIELD",
+        "stat_pill": "HOLD 2 TO 3 YEARS SAFE CASH/TBILLS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Retirees rarely fail because long-term stock averages fail—they stumble when severe market drops strike in years one through three. Keeping two years of cash in Treasury bills avoids selling crashed shares.",
+        "sfx": "whoosh",
+        "chapter_open": true,
+        "chapter_kicker": "RISK SHIELD",
+        "chapter_headline": "Surviving Market Drops In Early Retirement"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "FLEXIBLE GUARDRAILS | ADJUST 10% IN DIPS",
+        "stat_pill": "TRIM VACATIONS BRIEFLY DURING RECESSIONS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Trimming discretionary travel by ten percent strictly during red bear-market years raises portfolio survival odds near one hundred percent mathematically."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "FORGOTTEN ASSET | PAYING OFF HOME",
+        "stat_pill": "ZERO MORTGAGE SLASHES 25X TARGET",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Paying off a paid-for home before retiring drops required annual cash dramatically: cutting twenty-four thousand annual housing payments instantly reduces your freedom portfolio target by six hundred thousand dollars."
+      },
+      {
+        "img": "wealth_credit_score.jpg",
+        "grade": "cyan",
+        "chapter_tag": "FORGOTTEN TAILWIND | SOCIAL SECURITY",
+        "stat_pill": "LOWER REQUIRED PORTFOLIO LATER IN LIFE",
+        "rate": "-1%",
+        "pause_after": 0.22,
+        "text": "Remember also: projected Social Security checks in your sixties cover real core groceries and utilities, acting like an inflation-adjusted annuity that eases late-retirement withdrawal stress."
+      },
+      {
+        "img": "wealth_stock_terminal.jpg",
+        "grade": "amber",
+        "chapter_tag": "STAY ACTIVE | PASSION INCOME HELPS HUGE",
+        "stat_pill": "EARNING $15K/YR REPLACES $375K NEEDED",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Picking up relaxing part-time consulting or creative income covering just fifteen thousand yearly shrinks required retirement investments by three hundred seventy-five thousand cleanly."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "cyan",
+        "chapter_tag": "STEP ONE TONIGHT | TRACK CORE SPENDING",
+        "stat_pill": "WHAT DOES COMFORT ACTUALLY COST YOU?",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Spend ten minutes tonight totaling genuine baseline yearly bills excluding current savings transfers and paid-off debts—your personal freedom number becomes instantly concrete instead of foggy."
+      },
+      {
+        "img": "wealth_cash_inflation.jpg",
+        "grade": "violet",
+        "chapter_tag": "AVOID COMPARISON | DON'T FUND OTHERS' DREAMS",
+        "stat_pill": "BUILD YOUR LIFE NUMBER HONESTLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Ignore flashy internet luxury targets designed to induce insecurity. Freedom happens simply when invested assets cover calm mornings, loved ones, and health smoothly."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "amber",
+        "chapter_tag": "THREE BUCKETS | CASH + BONDS + EQUITIES",
+        "stat_pill": "KEEP GROWTH ENGINE ALIVE 40 YEARS",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Even inside retirement, maintain solid broad equity allocation so compounding outruns inflation gracefully across thirty-to-forty rewarding years."
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "cyan",
+        "chapter_tag": "ESTATE SIMPLICITY | CLEAN CONSOLIDATION",
+        "stat_pill": "FEWER ACCOUNTS, CLEAR BENEFICIARIES",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "Keep finances clean as decades pass: consolidate stray old brokerages, document login recovery cleanly, and verify beneficiaries so retirement stays peaceful for everyone you love."
+      },
+      {
+        "img": "wealth_bank_vault.jpg",
+        "grade": "violet",
+        "chapter_tag": "TEST RUN YEAR | PRACTICE FREEDOM BUDGET",
+        "stat_pill": "SIMULATE DRAWS 6 MONTHS EARLY",
+        "rate": "+0%",
+        "pause_after": 0.22,
+        "text": "One final smart step before giving notice: live strictly off your planned retirement monthly allowance during your final six working months while banking excess paychecks straight into cash reserves."
+      },
+      {
+        "img": "wealth_compound.jpg",
+        "grade": "cyan",
+        "chapter_tag": "RECAP | MULTIPLY ESSENTIALS BY 25",
+        "stat_pill": "THEN AUTOMATE YOUR MONTHLY PATH",
+        "rate": "+0%",
+        "pause_after": 0.25,
+        "text": "Multiply yearly core spending by twenty-five to twenty-eight, slash fixed overhead, layer Roth plus HSA bridges cleanly, and watch compounding carry you closer weekly.",
+        "chapter_open": true,
+        "chapter_kicker": "CONCLUSION",
+        "chapter_headline": "Freedom Is A Math Equation You Can Solve"
+      },
+      {
+        "img": "wealth_home_desk.jpg",
+        "grade": "amber",
+        "chapter_tag": "CTA | WHAT IS YOUR FREEDOM NUMBER?",
+        "stat_pill": "COMMENT YOUR TARGET AGE & SUBSCRIBE",
+        "rate": "+0%",
+        "pause_after": 0.35,
+        "text": "At what age would you love work to become completely optional? Comment your target age or monthly goal below, subscribe to @TheWealthLab-Suraj, and check our Tax Brackets video right next."
+      }
+    ]
   }
 ]
