@@ -1,7 +1,8 @@
 {
   "done_ids": [
     "wl_bank_001pct_trap",
-    "wl_credit_30pct_myth"
+    "wl_credit_30pct_myth",
+    "wl_car_payment_600"
   ],
-  "last_run": "2026-12-18_0751"
+  "last_run": "2026-12-18_1602"
 }
