@@ -56,30 +56,37 @@ def enhance_short_config(cfg: dict, channel_cfg: dict | None = None) -> dict:
     if channel_cfg:
         ch.update(channel_cfg)
     out = dict(cfg)
-    beats = {k: dict(v) for k, v in cfg.get("beats", {}).items()}
+    raw_beats = cfg.get("beats", {})
     lang = out.get("lang", ch.get("lang", "en"))
     channel_name = ch["channel_name"]
 
     out["template_id"] = _pick_template_id(out)
 
-    # Audio retention pacing across beats
     rate_map = {"hook": "+6%", "setup": "+3%", "escalate": "+6%", "panic": "+7%", "twist": "+3%", "cta": "+2%"}
-    for key, rate in rate_map.items():
-        if key in beats and "rate" not in beats[key]:
-            beats[key]["rate"] = rate
-
-    if "hook" in beats and beats["hook"].get("text"):
-        beats["hook"]["text"] = _ensure_channel_mention(beats["hook"]["text"], channel_name, lang)
-
     question = out.get("viewer_question") or (
         ch["default_question_hi"] if lang == "hi" else ch["default_question_en"]
     )
     out["viewer_question"] = question
 
-    if "cta" in beats and beats["cta"].get("text"):
-        beats["cta"]["text"] = _ensure_viewer_question(beats["cta"]["text"], question, channel_name, lang)
+    def _enrich_beat(key: str, beat: dict) -> dict:
+        b = dict(beat)
+        if key in rate_map and "rate" not in b:
+            b["rate"] = rate_map[key]
+        if key == "hook" and b.get("text"):
+            b["text"] = _ensure_channel_mention(b["text"], channel_name, lang)
+        if key == "cta" and b.get("text"):
+            b["text"] = _ensure_viewer_question(b["text"], question, channel_name, lang)
+        return b
 
-    out["beats"] = beats
+    if isinstance(raw_beats, dict):
+        out["beats"] = {k: _enrich_beat(k, v) for k, v in raw_beats.items()}
+    elif isinstance(raw_beats, list):
+        out["beats"] = [
+            _enrich_beat(str(b.get("name") or b.get("beat") or b.get("id") or ""), b)
+            for b in raw_beats
+        ]
+    else:
+        out["beats"] = raw_beats
     out.setdefault("thumb_kicker", ch["handle"].upper())
     out.setdefault("thumb_line1", (out.get("hook_pill") or out.get("yt_title", "WATCH NOW"))[:28].upper())
     out.setdefault("thumb_line2", (out.get("twist_main") or channel_name)[:30].upper())
