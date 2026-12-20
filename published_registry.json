@@ -107,6 +107,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-19T23:11:05.025297+00:00"
+    },
+    {
+      "topic_id": "wl_rule_of_72",
+      "mode": "short",
+      "yt_title": "The 5-Second Rule of 72 Every Investor Uses to Double Money 📈 #investing #compoundinterest #shorts",
+      "youtube_video_id": "Ff-9WUkAV9k",
+      "youtube_url": "https://www.youtube.com/watch?v=Ff-9WUkAV9k",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-20T01:30:22.649585+00:00"
     }
   ]
 }
