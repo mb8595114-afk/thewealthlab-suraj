@@ -9,6 +9,7 @@ on:
     - cron: '30 0 * * *'
     # Slot 3 (Adaptive Gate >=70%): 03:45 UTC = 10:45 PM EST / 7:45 PM PST (9:15 AM IST)
     - cron: '45 3 * * *'
+    - cron: '30 10 * * *'  # 16:00 IST (4th Short)
   workflow_dispatch:
 
 permissions:
