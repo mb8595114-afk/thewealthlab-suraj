@@ -129,6 +129,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-20T16:03:43.372779+00:00"
+    },
+    {
+      "topic_id": "wl_401k_match_free",
+      "mode": "short",
+      "yt_title": "The Guaranteed 100% Return Millions Leave on the Table Every Paycheck 💰 #401k #finance #shorts",
+      "youtube_video_id": "-GncgJx6Zmc",
+      "youtube_url": "https://www.youtube.com/watch?v=-GncgJx6Zmc",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-21T02:02:14.185937+00:00"
     }
   ]
 }
