@@ -5,7 +5,8 @@
     "wl_car_payment_600",
     "wl_rule_of_72",
     "wl_one_pct_fee_theft",
-    "wl_401k_match_free"
+    "wl_401k_match_free",
+    "wl_roth_ira_tax"
   ],
-  "last_run": "2026-12-21_0157"
+  "last_run": "2026-12-21_1614"
 }
