@@ -173,6 +173,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-22T16:23:35.485942+00:00"
+    },
+    {
+      "topic_id": "wl_long_04_million_dollar_math",
+      "mode": "long",
+      "yt_title": "How $500 a Month Quietly Turns Into $1,000,000+",
+      "youtube_video_id": "Uyx4rrtqVxk",
+      "youtube_url": "https://www.youtube.com/watch?v=Uyx4rrtqVxk",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-22T23:16:38.208594+00:00"
     }
   ]
 }
