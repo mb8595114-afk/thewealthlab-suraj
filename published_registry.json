@@ -195,6 +195,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-23T01:43:36.304156+00:00"
+    },
+    {
+      "topic_id": "wl_sp500_concentration",
+      "mode": "short",
+      "yt_title": "Wait: Buying the S&P 500 Doesn't Split Your Money Equally! 📊 #indexfunds #etf #shorts",
+      "youtube_video_id": "y-uGKmZVurE",
+      "youtube_url": "https://www.youtube.com/watch?v=y-uGKmZVurE",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-23T16:22:58.795369+00:00"
     }
   ]
 }
