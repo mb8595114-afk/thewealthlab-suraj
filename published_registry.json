@@ -206,6 +206,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-23T16:22:58.795369+00:00"
+    },
+    {
+      "topic_id": "wl_lifestyle_creep_raise",
+      "mode": "short",
+      "yt_title": "Why Getting a $10,000 Raise Still Leaves Most People Broke 💸 #budgeting #moneyhabits #shorts",
+      "youtube_video_id": "uW8RgMxQGPo",
+      "youtube_url": "https://www.youtube.com/watch?v=uW8RgMxQGPo",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-24T01:41:53.968504+00:00"
     }
   ]
 }
