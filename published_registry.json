@@ -217,6 +217,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-24T01:41:53.968504+00:00"
+    },
+    {
+      "topic_id": "wl_latte_vs_big3",
+      "mode": "short",
+      "yt_title": "Why Skipping $5 Coffee Won't Make You Rich (Fix These 3 Bills Instead) ☕ #frugality #finance #shorts",
+      "youtube_video_id": "-xW5wk2U8Co",
+      "youtube_url": "https://www.youtube.com/watch?v=-xW5wk2U8Co",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-24T16:18:05.582439+00:00"
     }
   ]
 }
