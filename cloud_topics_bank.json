@@ -2098,5 +2098,1520 @@
         "pause_after": 0.16
       }
     ]
+  },
+  {
+    "id": "wl_rule_of_70_inflation",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 801,
+    "hook_pill": "HALVING TIME MATH",
+    "twist_kicker": "INFLATION SPEED",
+    "twist_main": "70 ÷ INFLATION RATE",
+    "cta_kicker": "CHECK REAL VALUE",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "paper currency",
+      "central bank",
+      "supermarket prices",
+      "vintage coins",
+      "brass scale",
+      "host"
+    ],
+    "danger_words": [
+      "cuts",
+      "half"
+    ],
+    "clue_words": [
+      "inflation",
+      "70",
+      "purchasing"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "rule of 70",
+      "inflation math",
+      "macroeconomics",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "The Rule of 70: How Fast Inflation Cuts Cash in Half",
+    "yt_description": "Dividing 70 by annual inflation shows roughly how many years it takes for purchasing power to drop by 50%.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Want a five-second mental formula to see how fast inflation cuts your cash's buying power in half?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "Economists call it the Rule of 70: simply divide the number seventy by the annual inflation rate.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "At three and a half percent inflation, prices roughly double in just twenty years.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "At seven percent inflation, your cash loses half its purchasing power in only ten years flat.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "That single ratio shows why tracking nominal balance alone never tells the full economic story.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Try dividing seventy by your country's current inflation rate. Comment the number and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_real_vs_nominal_rate",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 802,
+    "hook_pill": "HEADLINE VS REAL",
+    "twist_kicker": "ONE KEY SUBTRACTION",
+    "twist_main": "REAL PURCHASING GAIN",
+    "cta_kicker": "DON'T IGNORE CPI",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "bank building",
+      "thermometer gauge",
+      "spreadsheet desk",
+      "economic newspaper",
+      "calculator keys",
+      "host"
+    ],
+    "danger_words": [
+      "miss",
+      "drops"
+    ],
+    "clue_words": [
+      "nominal",
+      "real",
+      "inflation"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "real return",
+      "nominal interest",
+      "inflation",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "Nominal vs Real Return: The One Subtraction Beginners Miss",
+    "yt_description": "A 6% headline interest rate feels exciting until you subtract 4% inflation and see only 2% real growth.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "If an account pays six percent interest while inflation runs at four percent, how much richer are you really?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "Most headlines spotlight only the nominal number—the raw percentage printed on the brochure.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "Economics separates that from the real return, roughly nominal yield minus the inflation rate.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "So six minus four leaves only two percent real growth in what your money can actually buy.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Comparing options on real return rather than headline slogans keeps math crystal clear.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Do you check real return or headline rate first? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_apr_vs_apy_math",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 803,
+    "hook_pill": "APR VS APY EXPLAINED",
+    "twist_kicker": "COMPOUNDING FREQUENCY",
+    "twist_main": "TRUE YEARLY COST",
+    "cta_kicker": "CHECK THE RIGHT ONE",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "bank contract",
+      "clock gears",
+      "glass hourglass",
+      "financial ledger",
+      "magnifying lens",
+      "host"
+    ],
+    "danger_words": [
+      "cost",
+      "mismatch"
+    ],
+    "clue_words": [
+      "apr",
+      "apy",
+      "compound"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "apr vs apy",
+      "compound interest",
+      "financial math",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "APR vs APY: Why Those Two Acronyms Never Match",
+    "yt_description": "APR skips compounding inside the year while APY includes it—knowing the difference clarifies loan and savings comparisons.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why do banks advertise APY on savings accounts, yet often highlight APR on borrowing rates?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "APR shows the simple annual rate without compounding within the year.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "APY factors in compounding—interest earning interest monthly or even daily—so APY is always slightly higher.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "When evaluating compounding frequency, comparing two different labels side-by-side creates distorted math.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Always compare savings to savings using APY, and total borrowing cost using compounding terms.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Did you know the exact difference between APR and APY? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_expense_ratio_drag",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 804,
+    "hook_pill": "SMALL FEE, BIG GAP",
+    "twist_kicker": "PERCENTAGE ON TOTAL",
+    "twist_main": "30-YEAR COMPOUND DRAG",
+    "cta_kicker": "CHECK COST FIRST",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "percentage coin",
+      "mountain peak",
+      "line blueprint",
+      "wooden abacus",
+      "accounting book",
+      "host"
+    ],
+    "danger_words": [
+      "drag",
+      "shrinks"
+    ],
+    "clue_words": [
+      "fee",
+      "ratio",
+      "compound"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "expense ratio",
+      "index fund fees",
+      "compounding math",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "How a 1% Fee Difference Compounds Over 30 Years",
+    "yt_description": "Illustrative math showing how annual percentage fees reduce ending balances far more than beginners expect.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "One percent a year sounds tiny—like giving up one small cup of coffee per hundred dollars, right?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "The catch is that annual percentage fees come out of your entire balance every single year, not just contributions.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "Because fees shrink the base that would have compounded next decade, the drag grows exponentially over time.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "In pure illustrative math over thirty years, even a one percent higher annual fee removes a large share of ending value.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Always compare fee structures carefully alongside risk and liquidity when studying long-term options.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Have you ever compared two funds by expense ratio alone? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_breakeven_loss_math",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 805,
+    "hook_pill": "NOT SYMMETRIC MATH",
+    "twist_kicker": "DOWN 50%, UP 100%",
+    "twist_main": "SMALLER BASE REALITY",
+    "cta_kicker": "DOWNSIDE MATTERS",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "balance scale",
+      "steep mountain",
+      "chess board",
+      "measuring tape",
+      "compass map",
+      "host"
+    ],
+    "danger_words": [
+      "drop",
+      "asymmetric"
+    ],
+    "clue_words": [
+      "50%",
+      "100%",
+      "recovery"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "loss recovery math",
+      "percentage asymmetry",
+      "risk math",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "Why a 50% Drop Needs a 100% Gain Just to Break Even",
+    "yt_description": "Percentage losses and gains are asymmetric—understanding recovery math prevents costly misunderstandings.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "If an asset drops fifty percent, surely a fifty percent rebound brings it back to even—right?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "Actually, no. Start with one hundred dollars: a fifty percent fall leaves just fifty dollars remaining.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "Now a fifty percent gain on fifty dollars adds only twenty-five—leaving you at seventy-five, still down twenty-five percent.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "To climb back from fifty to one hundred, you need a full one hundred percent gain.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "That asymmetric math is why risk management and diversification dominate serious economic textbooks.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Did that percentage jump surprise you? Comment yes or no and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_opportunity_cost_econ",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 806,
+    "hook_pill": "THE INVISIBLE COST",
+    "twist_kicker": "FOREGONE ALTERNATIVE",
+    "twist_main": "STICKER PRICE VS TRUE COST",
+    "cta_kicker": "THINK IN PAIRS",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "fork road",
+      "train junction",
+      "pocket watch",
+      "wooden blocks",
+      "chess pieces",
+      "host"
+    ],
+    "danger_words": [
+      "hidden",
+      "gave"
+    ],
+    "clue_words": [
+      "opportunity",
+      "cost",
+      "alternative"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "opportunity cost",
+      "economics 101",
+      "wealth math",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "Opportunity Cost: The Hidden Price Tag on Every Choice",
+    "yt_description": "Every dollar spent carries a second unseen cost—the best alternative you gave up by using it there.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "If you buy a gadget for five hundred dollars, is five hundred really its entire economic cost?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "Economists answer no—every choice carries a second invisible price called opportunity cost.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "Opportunity cost is the value of the very next best alternative you had to pass up.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "That applies equally to cash, career hours, and attention spent on low-return projects.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Asking 'what am I saying no to?' turns vague budgets into clear, calm trade-offs.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "What is the biggest trade-off you evaluate before buying? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_marginal_tax_bracket",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 807,
+    "hook_pill": "PROGRESSIVE BUCKETS",
+    "twist_kicker": "ONLY THE EXTRA DOLLAR",
+    "twist_main": "EFFECTIVE VS MARGINAL",
+    "cta_kicker": "KNOW THE MATH",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "glass buckets",
+      "measuring jug",
+      "government building",
+      "paper ledger",
+      "brass weights",
+      "host"
+    ],
+    "danger_words": [
+      "myth",
+      "shrinks"
+    ],
+    "clue_words": [
+      "bracket",
+      "marginal",
+      "effective"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "marginal tax rate",
+      "tax bracket myth",
+      "economics",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "Tax Bracket Myth: Earning More Never Shrinks Your Whole Paycheck",
+    "yt_description": "Progressive tax brackets only tax the extra dollars inside each tier—not your entire prior income.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Have you ever heard someone turn down a raise because they fear a higher tax bracket?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "That is one of the most persistent math myths in personal economics.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "Under progressive tax brackets, income fills separate buckets sequentially from bottom to top.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "Only the extra dollars above a threshold are taxed at the higher rate—never your earlier paycheck.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Your effective tax rate—total tax divided by total income—is almost always lower than your top bracket.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Did anyone ever warn you about bumping into a bracket? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_gdp_vs_wellbeing",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 808,
+    "hook_pill": "GDP BLIND SPOTS",
+    "twist_kicker": "COUNTING TRANSACTIONS",
+    "twist_main": "QUALITY VS QUANTITY",
+    "cta_kicker": "OTHER INDICATORS",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "container port",
+      "cargo ship",
+      "city skyline",
+      "family park",
+      "factory floor",
+      "host"
+    ],
+    "danger_words": [
+      "disasters",
+      "misses"
+    ],
+    "clue_words": [
+      "gdp",
+      "transactions",
+      "wellbeing"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "gdp explained",
+      "macroeconomics",
+      "cost of living",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "Why Rising GDP Doesn't Always Feel Like a Better Life",
+    "yt_description": "GDP counts total market transactions—including repairs after disasters—while missing unpaid care and leisure time.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "When news reports say GDP grew this year, why can everyday households still feel squeezed?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "GDP measures the total dollar value of finished goods and services traded inside an economy.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "It increases for productive inventions—yet it also counts clean-up costs after storms or traffic accidents.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "Meanwhile, GDP skips unpaid home care, free open-source tools, and how unevenly income spreads.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "That is why economists pair GDP with median wages, inflation, and purchasing power.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Which economic indicator feels most real to you? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_supply_demand_surge",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 809,
+    "hook_pill": "FIXED SUPPLY MATH",
+    "twist_kicker": "ELASTICITY EXPLAINED",
+    "twist_main": "PEAK DEMAND SPIKE",
+    "cta_kicker": "TIMING FLEXIBILITY",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "airport terminal",
+      "airplane wing",
+      "departures board",
+      "highway traffic",
+      "hotel lobby",
+      "host"
+    ],
+    "danger_words": [
+      "triple",
+      "fixed"
+    ],
+    "clue_words": [
+      "supply",
+      "demand",
+      "elasticity"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "supply and demand",
+      "dynamic pricing",
+      "microeconomics",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "Why Flight Tickets Triple Right Before a Holiday",
+    "yt_description": "Classic supply-and-demand elasticity explains dynamic pricing when capacity stays fixed.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why does the exact same airplane seat cost three times more on a Friday holiday evening?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "An airplane has a hard fixed supply of seats—airlines cannot bolt on extra rows overnight.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "When everyone wants the same date simultaneously, demand spikes sharply against that flat supply.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "Dynamic pricing algorithms raise fares smoothly until remaining demand matches available seats.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Shifting demand by even two days off-peak often taps into vastly lower elasticity.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Do you book early or travel off-peak? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_cpi_basket_inflation",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 810,
+    "hook_pill": "INSIDE THE CPI BASKET",
+    "twist_kicker": "WEIGHTED AVERAGES",
+    "twist_main": "PERSONAL INFLATION",
+    "cta_kicker": "HOUSING & FOOD",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "shopping basket",
+      "fuel pump",
+      "apartment building",
+      "bread bakery",
+      "market stall",
+      "host"
+    ],
+    "danger_words": [
+      "differs",
+      "squeeze"
+    ],
+    "clue_words": [
+      "cpi",
+      "basket",
+      "personal"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "cpi basket",
+      "inflation",
+      "macroeconomics",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "How Governments Actually Measure Inflation (The CPI Basket)",
+    "yt_description": "The Consumer Price Index tracks a weighted shopping basket—so your personal inflation rate can differ from the headline.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "How does a statistics agency turn millions of store prices into one single inflation percentage?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "They build a representative Consumer Price Index basket—housing, food, transport, energy, and healthcare.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "Each category receives a weight based on how much an average household spends on it.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "Your personal inflation rate can be much higher or lower depending on what dominates your own budget.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Understanding the basket lets you interpret economic headlines with genuine precision.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Which expense jumped fastest in your budget this year? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_purchasing_power_parity",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 811,
+    "hook_pill": "PPP VS EXCHANGE RATE",
+    "twist_kicker": "GLOBAL PRICE GAP",
+    "twist_main": "LOCAL WAGES MATTER",
+    "cta_kicker": "HONEST COMPARISONS",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "currency notes",
+      "world globe",
+      "street market",
+      "international airport",
+      "coffee cup",
+      "host"
+    ],
+    "danger_words": [
+      "gap",
+      "raw"
+    ],
+    "clue_words": [
+      "ppp",
+      "exchange",
+      "local"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "purchasing power parity",
+      "exchange rates",
+      "global economics",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "Why a $5 Coffee Costs $1 Elsewhere (Big Mac Math)",
+    "yt_description": "Purchasing Power Parity compares real local living costs instead of raw exchange rates.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why does converting a salary directly using exchange rates often mislead global comparisons?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "Market exchange rates reflect international trade and capital flows—not the price of local rent or groceries.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "Purchasing Power Parity adjusts prices to compare what identical goods cost inside each country.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "Non-traded services like haircuts and housing cost far less where local labor costs are lower.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Economists use PPP whenever comparing actual everyday living standards across borders.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Which country surprised you most with local prices? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_liquidity_vs_networth",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 812,
+    "hook_pill": "PAPER WEALTH VS CASH",
+    "twist_kicker": "LIQUIDITY GAP",
+    "twist_main": "URGENT BILLS TEST",
+    "cta_kicker": "TWO METRICS MATTER",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "brick house",
+      "bank vault",
+      "wallet cash",
+      "emergency sign",
+      "balance sheet",
+      "host"
+    ],
+    "danger_words": [
+      "urgent",
+      "poor"
+    ],
+    "clue_words": [
+      "liquidity",
+      "net",
+      "cash"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "liquidity",
+      "net worth",
+      "financial literacy",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "Why 'Asset Rich, Cash Poor' Happens in Real Life",
+    "yt_description": "Net worth counts property and equity—yet only liquid cash covers an urgent bill tomorrow morning.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "How can someone own valuable property on paper yet still struggle to cover an unexpected repair bill?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "Economics separates net worth—assets minus debts—from liquidity, which measures how fast an asset turns into cash.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "A house or rare collectible may hold strong long-term value yet take months to sell without discounts.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "Cash and short-term deposits convert quickly, acting as a shock absorber during surprises.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Healthy balance sheets monitor both total net worth and accessible liquidity together.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Which metric do you check more often? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_sunk_cost_business",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 813,
+    "hook_pill": "GONE MONEY RULE",
+    "twist_kicker": "ESCALATION TRAP",
+    "twist_main": "FORWARD-ONLY MATH",
+    "cta_kicker": "IGNORE PAST COST",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "construction crane",
+      "empty stadium",
+      "cargo train",
+      "boardroom table",
+      "blueprint paper",
+      "host"
+    ],
+    "danger_words": [
+      "failing",
+      "bad"
+    ],
+    "clue_words": [
+      "sunk",
+      "forward",
+      "cost"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "sunk cost",
+      "business economics",
+      "decision making",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "Why Huge Companies Keep Funding Failing Projects",
+    "yt_description": "Escalation of commitment and sunk cost math explain why organizations throw good money after bad.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Why do billion-dollar companies sometimes keep funding projects everyone knows are failing?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "That is the sunk cost fallacy inside corporate budgets—managers hesitate to write off past spending publicly.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "In strict economic theory, money already spent and unrecoverable cannot be changed by future choices.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "Only future marginal costs and expected future benefits belong inside today's decision.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Asking 'would we fund this fresh from zero today?' instantly clarifies the math.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Ever seen a project run way past its original deadline? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_central_bank_interest",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 814,
+    "hook_pill": "THE RATE LEVER",
+    "twist_kicker": "BORROWING SLOWS DOWN",
+    "twist_main": "SAVING LOOKS BETTER",
+    "cta_kicker": "LAGGED EFFECT",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "federal reserve",
+      "marble pillars",
+      "banknote printing",
+      "construction site",
+      "clock tower",
+      "host"
+    ],
+    "danger_words": [
+      "slows",
+      "pricier"
+    ],
+    "clue_words": [
+      "rates",
+      "central",
+      "inflation"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "interest rates",
+      "central bank",
+      "inflation",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "How Raising Interest Rates Actually Cools Down Inflation",
+    "yt_description": "Central banks raise benchmark rates to make borrowing pricier and saving more attractive, slowing total spending.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "When a central bank raises interest rates by half a point, how does that slow down grocery inflation?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "Benchmark rates influence what banks charge each other—which ripples out to mortgages, loans, and business credit.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "Higher borrowing costs cool large purchases and expansion plans, easing overall demand for goods.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "At the same time, higher deposit yields reward holding cash instead of spending right away.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "Because contracts reset slowly, rate changes often take months to show up in price data.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "Do higher rates affect borrowing or saving more for you? Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
+  },
+  {
+    "id": "wl_diversification_variance",
+    "lang": "en",
+    "theme": "science",
+    "scenes_dir": "wealth_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "THE WEALTH LAB • DATA",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 815,
+    "hook_pill": "MATH OF DIVERSIFICATION",
+    "twist_kicker": "UNCORRELATED SWINGS",
+    "twist_main": "SMOOTHING VOLATILITY",
+    "cta_kicker": "RISK VS RETURN",
+    "cta_main": "Subscribe to @TheWealthLab-Suraj",
+    "p1_imgs": [
+      "wealth_compound.jpg",
+      "wealth_cash_inflation.jpg",
+      "wealth_stock_terminal.jpg"
+    ],
+    "p2_imgs": [
+      "wealth_bank_vault.jpg",
+      "wealth_home_desk.jpg"
+    ],
+    "visual_queries": [
+      "woven basket",
+      "ocean waves",
+      "bridge cables",
+      "geometric tiles",
+      "compass needle",
+      "host"
+    ],
+    "danger_words": [
+      "volatility",
+      "swings"
+    ],
+    "clue_words": [
+      "diversification",
+      "variance",
+      "correlation"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthlab"
+    ],
+    "yt_tags": [
+      "diversification",
+      "variance math",
+      "economics",
+      "thewealthlab",
+      "shorts"
+    ],
+    "yt_title": "Why Splitting Eggs Across Baskets Cuts Volatility Mathematically",
+    "yt_description": "Basic portfolio variance shows uncorrelated assets smooth swings without relying on luck.\n\nEducational economics and math explainer only — not financial advice or guaranteed returns.\n\n#economics #financialliteracy #thewealthlab #shorts",
+    "beats": [
+      {
+        "name": "hook",
+        "text": "Is 'don't put all your eggs in one basket' just old wisdom—or actual mathematical physics?",
+        "rate": "+3%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "setup",
+        "text": "Harry Markowitz won the Nobel Prize showing it is pure variance math.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "escalate",
+        "text": "When two assets do not move in lockstep, highs in one partially cancel dips in the other.",
+        "rate": "+1%",
+        "pitch": "+0Hz",
+        "pause_after": 0.22
+      },
+      {
+        "name": "panic",
+        "text": "Combining uncorrelated exposures lowers overall portfolio swings below the average of its individual parts.",
+        "rate": "+2%",
+        "pitch": "+0Hz",
+        "pause_after": 0.24
+      },
+      {
+        "name": "twist",
+        "text": "It never eliminates risk entirely, yet it removes unnecessary single-point failure.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.28
+      },
+      {
+        "name": "cta",
+        "text": "That is textbook educational math—not personal advice. Comment below and subscribe to The Wealth Lab.",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "pause_after": 0.2
+      }
+    ]
   }
 ]
