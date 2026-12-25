@@ -250,6 +250,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-25T01:40:53.156382+00:00"
+    },
+    {
+      "topic_id": "wl_snowball_vs_avalanche",
+      "mode": "short",
+      "yt_title": "Debt Snowball vs Avalanche: Which Pays Off Debt Faster? ❄️ #debtfree #shorts",
+      "youtube_video_id": "6SkGRIIdiHM",
+      "youtube_url": "https://www.youtube.com/watch?v=6SkGRIIdiHM",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-25T16:08:18.709547+00:00"
     }
   ]
 }
