@@ -239,6 +239,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-24T23:11:21.341157+00:00"
+    },
+    {
+      "topic_id": "wl_emergency_before_stocks",
+      "mode": "short",
+      "yt_title": "The #1 Rookie Mistake Forcing Investors to Sell at a Loss 🚨 #investing #shorts",
+      "youtube_video_id": "x164V3svMHA",
+      "youtube_url": "https://www.youtube.com/watch?v=x164V3svMHA",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-25T01:40:53.156382+00:00"
     }
   ]
 }
